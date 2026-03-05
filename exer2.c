@@ -1,0 +1,8 @@
+#include <stdio.h>
+int main() {
+int ano_atual = 2026;
+int ano_nascimento = 2005;
+int idade = ano_atual - ano_nascimento;
+printf("A idade e: %d anos\n", idade);
+return 0;
+}
